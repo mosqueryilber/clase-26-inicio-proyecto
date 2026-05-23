@@ -1,0 +1,3 @@
+La ruta POST /reporte recibe información enviada por el usuario.
+Sirve para registrar mensajes o reportes en una aplicación comunitaria.
+Puede servir para alertas o comunicación ciudadana.
